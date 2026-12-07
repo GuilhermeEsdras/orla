@@ -384,8 +384,8 @@ function Index() {
           <span>Orla Bebidas Botânicas</span>
           <span>{EMPRESA.cidade}</span>
           <a href={`mailto:${EMPRESA.email}`}>{EMPRESA.email}</a>
-          <a href={EMPRESA.lab} target="_blank" rel="noopener noreferrer">
-            lab.esdras.tech ↗
+          <a href={EMPRESA.site} target="_blank" rel="noopener noreferrer">
+            esdras.tech ↗
           </a>
           <a href={EMPRESA.github} target="_blank" rel="noopener noreferrer">
             GitHub ↗

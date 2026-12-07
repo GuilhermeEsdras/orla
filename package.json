@@ -1,14 +1,14 @@
 {
   "name": "orla",
   "version": "1.0.0",
-  "description": "ORLA — Interactive 3D botanical beverage showcase built with Three.js, GSAP, and TanStack Start.",
+  "description": "ORLA: Interactive 3D botanical beverage showcase built with Three.js, GSAP, and TanStack Start.",
   "license": "MIT",
   "author": {
     "name": "Guilherme Esdras",
     "email": "contato@esdras.tech",
     "url": "https://esdras.tech"
   },
-  "homepage": "https://orla-nu-coral.vercel.app",
+  "homepage": "https://orla-by-esdras.vercel.app",
   "repository": {
     "type": "git",
     "url": "https://github.com/GuilhermeEsdras/orla.git"

@@ -1,10 +1,10 @@
-# Decisões Arquiteturais (ADRs) — ORLA
+# Decisões Arquiteturais (ADRs): ORLA
 
 Registro conciso das principais decisões técnicas tomadas durante a concepção e refatoração do **ORLA**.
 
 ---
 
-## ADR-001 — Lata 3D 100% Procedural em Three.js em vez de modelo `.glb`
+## ADR-001: Lata 3D 100% Procedural em Three.js em vez de modelo `.glb`
 
 - **Contexto**: modelos `.glb` fotorealistas com malha de alta densidade e mapas HDRI costumam adicionar entre 3 MB e 12 MB ao carregamento inicial.
 - **Decisão**: sintetizar o corpo (`CylinderGeometry`), tampa e base côncava (`LatheGeometry`), anel lacre (`ExtrudeGeometry`), alumínio escovado (`CanvasTexture`) e estúdio de luz (`PMREMGenerator`) diretamente em `src/lata.js`.
@@ -15,7 +15,7 @@ Registro conciso das principais decisões técnicas tomadas durante a concepçã
 
 ---
 
-## ADR-002 — Rótulo PBR Dinâmico via Canvas 2D + `metalnessMap`
+## ADR-002: Rótulo PBR Dinâmico via Canvas 2D + `metalnessMap`
 
 - **Contexto**: cada sabor compartilha a mesma hierarquia tipográfica (`ZERO AÇÚCAR`, `orla`, nome do sabor, `350 ML`) sobre artes botânicas distintas.
 - **Decisão**: gerar em tempo de execução duas texturas `2048×1024` (`map` sRGB e `metalnessMap`) em `src/rotulo.js`, aplicando compensação horizontal cilíndrica `SX`.
@@ -26,7 +26,7 @@ Registro conciso das principais decisões técnicas tomadas durante a concepçã
 
 ---
 
-## ADR-003 — Separação entre SSR (TanStack Start) e Módulos ES Nativos de Motion/3D
+## ADR-003: Separação entre SSR (TanStack Start) e Módulos ES Nativos de Motion/3D
 
 - **Contexto**: landing pages interativas ricas em WebGL/GSAP frequentemente sofrem com perda de SEO (SPA pura) ou gargalos de reconciliação React quando o estado de animação vive em `useState`.
 - **Decisão**: manter a rota `/` em `src/routes/index.tsx` com marcação SSR completa e carregar `src/main.js` via `import()` dinâmico no cliente, retornando uma função `destruir()` no cleanup do `useEffect`.
@@ -37,7 +37,7 @@ Registro conciso das principais decisões técnicas tomadas durante a concepçã
 
 ---
 
-## ADR-004 — Bolhas Determinísticas com PRNG Mulberry32 em 100% CSS
+## ADR-004: Bolhas Determinísticas com PRNG Mulberry32 em 100% CSS
 
 - **Contexto**: animar 60 partículas via JavaScript/Canvas a cada frame consome CPU desnecessariamente quando a física é periódica.
 - **Decisão**: gerar posições, tamanhos, velocidades e desvios uma única vez com PRNG Mulberry32 (`src/bolhas.js`), distribuídos via aproximação gaussiana `(r() + r() + r()) / 3`, delegando todo o movimento para animações CSS compositor-only (`translate`, `transform`).
@@ -47,7 +47,7 @@ Registro conciso das principais decisões técnicas tomadas durante a concepçã
 
 ---
 
-## ADR-005 — Assets WebP Locais e Pipeline Nativo Vite 8 + Nitro na Vercel
+## ADR-005: Assets WebP Locais e Pipeline Nativo Vite 8 + Nitro na Vercel
 
 - **Contexto**: dependências de build proprietárias ou assets hospedados em CDNs efêmeros comprometem a longevidade e a portabilidade de projetos Open Source.
 - **Decisão**: embutir todos os 33 assets `.webp` diretamente em `src/assets/` (resolvidos via `import.meta.glob` com hash de conteúdo pelo Vite) e usar `vite.config.ts` nativo com TanStack Start + Nitro + `vercel.json`.

@@ -1,6 +1,6 @@
-# Guia de Build e Deploy — ORLA
+# Guia de Build e Deploy: ORLA
 
-O **ORLA** utiliza **TanStack Start + Vite 8 + Nitro** e está pronto para deploy imediato na **Vercel** (região `gru1` — São Paulo) com SSR nativo e cache imutável para assets estáticos.
+O **ORLA** utiliza **TanStack Start + Vite 8 + Nitro** e está pronto para deploy imediato na **Vercel** (região `gru1`, São Paulo) com SSR nativo e cache imutável para assets estáticos.
 
 ---
 
@@ -60,7 +60,7 @@ npx vercel --prod
 
 ## 3. Integração opcional com `lab.esdras.tech`
 
-Assim como outros projetos de vitrine (ex.: Ledgerly e Waitless), o ORLA está publicado em [`https://orla-nu-coral.vercel.app`](https://orla-nu-coral.vercel.app) e integrado ao portal [lab.esdras.tech](https://lab.esdras.tech).
+Assim como outros projetos de vitrine, a ORLA está publicada em [`https://orla-by-esdras.vercel.app`](https://orla-by-esdras.vercel.app) e presente no portfólio oficial em [`esdras.tech`](https://esdras.tech).
 
 ---
 

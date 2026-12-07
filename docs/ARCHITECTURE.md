@@ -1,4 +1,4 @@
-# Arquitetura Técnica — ORLA
+# Arquitetura Técnica: ORLA
 
 Este documento detalha a arquitetura de engenharia, o pipeline de renderização WebGL/PBR, o sistema de físicas de partículas e o modelo híbrido SSR + módulos ES nativos adotados no projeto **ORLA**.
 
