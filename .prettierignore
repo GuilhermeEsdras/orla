@@ -1,0 +1,9 @@
+dist
+.output
+.nitro
+.tanstack
+.vercel
+coverage
+bun.lock
+src/routeTree.gen.ts
+*.min.js

@@ -1,0 +1,7 @@
+/**
+ * Entrada Tailwind CSS v4 (usada pelas telas de erro, 404 e utilitários pontuais).
+ * Os estilos da experiência interativa principal ficam em `src/style.css`,
+ * carregados via link dedicado em `src/routes/__root.tsx`.
+ */
+@import "tailwindcss" source(none);
+@source "../src";
