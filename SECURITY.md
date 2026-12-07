@@ -1,6 +1,6 @@
 # Política de Segurança
 
-A **Esdras Tech Solutions** trata segurança e integridade de código com prioridade máxima.
+Levamos a segurança e a integridade do código com prioridade máxima.
 
 ## Versões suportadas
 

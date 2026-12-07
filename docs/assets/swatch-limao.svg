@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="22" viewBox="0 0 128 22" role="img" aria-label="Lime &amp; Mint palette #168a52 #073d23 #a8f56e">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#021009"/>
+      <stop offset="55%" stop-color="#168a52"/>
+      <stop offset="100%" stop-color="#a8f56e"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="22" rx="6" fill="url(#g)"/>
+  <circle cx="14" cy="11" r="5" fill="#a8f56e" stroke="#f5efe6" stroke-width="1.2"/>
+  <text x="72" y="15" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" font-weight="600" fill="#f5efe6">#a8f56e</text>
+</svg>

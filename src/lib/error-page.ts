@@ -57,7 +57,7 @@ export function renderErrorPage(): string {
   </head>
   <body>
     <div class="card">
-      <p class="tag">ORLA · Esdras Tech Solutions</p>
+      <p class="tag">ORLA</p>
       <h1>Não foi possível carregar esta página</h1>
       <p>Ocorreu uma falha temporária no servidor. Tente recarregar ou retornar ao início.</p>
       <div class="actions">

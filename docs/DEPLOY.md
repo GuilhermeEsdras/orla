@@ -60,7 +60,7 @@ npx vercel --prod
 
 ## 3. Integração opcional com `lab.esdras.tech`
 
-Assim como outros projetos de vitrine da Esdras Tech Solutions (ex.: Ledgerly e Waitless), o ORLA pode ser acessado diretamente no seu domínio dedicado da Vercel (`https://orla-esdras.vercel.app` ou domínio customizado `orla.esdras.tech`) ou publicado como destaque no portal [lab.esdras.tech](https://lab.esdras.tech).
+Assim como outros projetos de vitrine (ex.: Ledgerly e Waitless), o ORLA está publicado em [`https://orla-nu-coral.vercel.app`](https://orla-nu-coral.vercel.app) e integrado ao portal [lab.esdras.tech](https://lab.esdras.tech).
 
 ---
 
@@ -68,7 +68,7 @@ Assim como outros projetos de vitrine da Esdras Tech Solutions (ex.: Ledgerly e 
 
 - [ ] A página inicial (`/`) carrega via SSR com status `200` e exibe o título **Zero açúcar.** imediatamente.
 - [ ] A lata 3D WebGL renderiza com os 3 rótulos (`Maracujá`, `Limão & Hortelã`, `Açaí`) e responde ao arraste e às teclas `1`, `2`, `3`.
-- [ ] Os botões **Pedir agora** e **Revendedores** apontam para o WhatsApp oficial da Esdras Tech Solutions.
+- [ ] Os botões **Pedir agora** e **Revendedores** abrem o link de WhatsApp com a mensagem correta do sabor selecionado.
 - [ ] Os painéis **Botânicos**, **Onde Encontrar** e **Sobre** abrem com animação suave e fecham com `Escape`.
 - [ ] A imagem Open Graph `/og-cover.png` responde com status `200`.
 - [ ] Os headers de segurança e `Cache-Control` estão presentes nas respostas HTTP.

@@ -1,14 +1,14 @@
 {
   "name": "orla",
   "version": "1.0.0",
-  "description": "ORLA — Experiência interativa 3D em Three.js, GSAP e TanStack Start para refrigerante botânico zero açúcar. Projeto oficial de portfólio Open Source da Esdras Tech Solutions.",
+  "description": "ORLA — Interactive 3D botanical beverage showcase built with Three.js, GSAP, and TanStack Start.",
   "license": "MIT",
   "author": {
     "name": "Guilherme Esdras",
     "email": "contato@esdras.tech",
     "url": "https://esdras.tech"
   },
-  "homepage": "https://github.com/GuilhermeEsdras/orla#readme",
+  "homepage": "https://orla-nu-coral.vercel.app",
   "repository": {
     "type": "git",
     "url": "https://github.com/GuilhermeEsdras/orla.git"

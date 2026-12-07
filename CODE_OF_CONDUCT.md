@@ -4,7 +4,7 @@ Este projeto adota o [Contributor Covenant](https://www.contributor-covenant.org
 
 ## Nosso compromisso
 
-Mantemos um ambiente acolhedor, respeitoso e livre de assédio para todas as pessoas que contribuem, utilizam ou acompanham projetos Open Source da **Esdras Tech Solutions**, independentemente de nível de experiência, identidade, origem ou características pessoais.
+Mantemos um ambiente acolhedor, respeitoso e livre de assédio para todas as pessoas que contribuem, utilizam ou acompanham este projeto, independentemente de nível de experiência, identidade, origem ou características pessoais.
 
 ## Comportamentos esperados
 

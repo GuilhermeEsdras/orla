@@ -90,10 +90,9 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { title: "ORLA · Refrigerante botânico zero açúcar" },
       {
         name: "description",
-        content:
-          "Refrigerante botânico zero açúcar com extrato natural de frutas brasileiras. Experiência interativa 3D por Esdras Tech Solutions.",
+        content: "Refrigerante botânico zero açúcar com extrato natural de frutas brasileiras.",
       },
-      { name: "author", content: `${EMPRESA.autor} · ${EMPRESA.nome}` },
+      { name: "author", content: EMPRESA.autor },
       { property: "og:title", content: "ORLA · Refrigerante botânico zero açúcar" },
       {
         property: "og:description",

@@ -8,8 +8,6 @@ export interface EmpresaInfo {
   readonly lab: string;
   readonly bio: string;
   readonly email: string;
-  readonly instagram: string;
-  readonly instagramHandle: string;
   readonly linkedin: string;
   readonly github: string;
   readonly whatsapp: string;

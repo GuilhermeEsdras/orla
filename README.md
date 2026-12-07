@@ -1,146 +1,144 @@
 <div align="center">
-  <a href="https://esdras.tech">
-    <img src="docs/assets/banner.png" alt="ORLA — Refrigerante botânico zero açúcar. Experiência interativa 3D em Three.js, GSAP e TanStack Start por Esdras Tech Solutions." width="100%" />
+  <a href="https://orla-nu-coral.vercel.app">
+    <img src="docs/assets/banner.png" alt="ORLA — Zero-sugar Brazilian botanical sparkling beverage. Interactive 3D web experience built with Three.js, GSAP, and TanStack Start." width="100%" />
   </a>
 
-  <p><b>Português (Brasil)</b> · <a href="README.en.md">English</a></p>
+  <p><strong>English</strong> · <a href="README.pt-BR.md">Português (Brasil)</a></p>
 
-  <h1>ORLA · Experiência Interativa 3D</h1>
+  <h1>ORLA · Interactive 3D Experience</h1>
 
   <p>
-    Landing page editorial com lata 3D procedural em <strong>Three.js</strong>, coreografia líquida em <strong>GSAP</strong>,
-    física de partículas com resolução de colisão AABB e entrega SSR em <strong>TanStack Start + Nitro</strong>.<br />
-    Projeto oficial Open Source de portfólio da <a href="https://esdras.tech"><strong>Esdras Tech Solutions</strong></a>.
+    Editorial product showcase featuring a procedural <strong>Three.js</strong> 3D aluminum can,
+    liquid choreography in <strong>GSAP</strong>, AABB collision-aware fruit physics, and SSR via
+    <strong>TanStack Start + Nitro</strong>.
   </p>
 
   <p>
-    <a href="https://esdras.tech"><img alt="Esdras Tech Solutions" src="https://img.shields.io/badge/Esdras_Tech-esdras.tech-b8620a?style=for-the-badge&logoColor=white" /></a>
-    <a href="https://lab.esdras.tech"><img alt="Esdras Tech Lab" src="https://img.shields.io/badge/Vitrine-lab.esdras.tech-168a52?style=for-the-badge&logoColor=white" /></a>
-    <a href="docs/ARCHITECTURE.md"><img alt="Arquitetura" src="https://img.shields.io/badge/Docs-Arquitetura-6e2494?style=for-the-badge&logoColor=white" /></a>
-    <a href="docs/DEPLOY.md"><img alt="Deploy Vercel" src="https://img.shields.io/badge/Deploy-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+    <a href="https://orla-nu-coral.vercel.app"><img alt="Live Demo" src="https://img.shields.io/badge/Live_Demo-b8620a?style=for-the-badge" /></a>
+    <a href="docs/ARCHITECTURE.md"><img alt="Architecture" src="https://img.shields.io/badge/Architecture-168a52?style=for-the-badge" /></a>
+    <a href="https://lab.esdras.tech"><img alt="Showcase Lab" src="https://img.shields.io/badge/Lab-6e2494?style=for-the-badge" /></a>
   </p>
 
   <p>
     <img alt="React 19" src="https://img.shields.io/badge/React-19-149ECA?style=flat-square&logo=react&logoColor=white" />
-    <img alt="TanStack Start" src="https://img.shields.io/badge/TanStack_Start-SSR-FF4154?style=flat-square&logo=reactquery&logoColor=white" />
-    <img alt="Three.js" src="https://img.shields.io/badge/Three.js-WebGL_PBR-000000?style=flat-square&logo=threedotjs&logoColor=white" />
-    <img alt="GSAP 3" src="https://img.shields.io/badge/GSAP-3.15-88CE02?style=flat-square&logo=greensock&logoColor=white" />
-    <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-Strict-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+    <img alt="Three.js WebGL" src="https://img.shields.io/badge/Three.js-WebGL-000000?style=flat-square&logo=threedotjs&logoColor=white" />
+    <img alt="GSAP 3" src="https://img.shields.io/badge/GSAP-3-88CE02?style=flat-square" />
+    <img alt="TypeScript 5" src="https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript&logoColor=white" />
     <img alt="Vite 8" src="https://img.shields.io/badge/Vite-8-646CFF?style=flat-square&logo=vite&logoColor=white" />
     <img alt="Tailwind CSS 4" src="https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
-    <img alt="Vitest" src="https://img.shields.io/badge/Vitest-4-6E9F18?style=flat-square&logo=vitest&logoColor=white" />
-    <a href="LICENSE"><img alt="Licença MIT" src="https://img.shields.io/badge/License-MIT-f5efe6?style=flat-square&labelColor=14110f" /></a>
+    <img alt="Vitest 4" src="https://img.shields.io/badge/Vitest-4-6E9F18?style=flat-square&logo=vitest&logoColor=white" />
+    <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/License-MIT-b8620a?style=flat-square" /></a>
   </p>
 
   <p>
-    <a href="#-visão-geral"><kbd>✨ Visão Geral</kbd></a> &nbsp;
-    <a href="#-engenharia-visual--desafios-resolvidos"><kbd>⚙️ Engenharia Visual</kbd></a> &nbsp;
-    <a href="#-arquitetura--diagramas"><kbd>🧩 Arquitetura</kbd></a> &nbsp;
-    <a href="#-executando-localmente"><kbd>🚀 Rodar Localmente</kbd></a> &nbsp;
-    <a href="#-esdras-tech-solutions"><kbd>🏢 Esdras Tech</kbd></a>
+    <a href="#overview"><kbd>Overview</kbd></a> &nbsp;
+    <a href="#visual-engineering"><kbd>Visual Engineering</kbd></a> &nbsp;
+    <a href="#architecture--diagrams"><kbd>Architecture</kbd></a> &nbsp;
+    <a href="#running-locally"><kbd>Run Locally</kbd></a> &nbsp;
+    <a href="#documentation"><kbd>Docs</kbd></a>
   </p>
 
   <hr />
 </div>
 
-## ✨ Visão Geral
+## Overview
 
-O **ORLA** é um projeto demonstrativo de engenharia front-end e computação gráfica web criado pela **[Esdras Tech Solutions](https://esdras.tech)** para uma marca conceitual de refrigerante botânico zero açúcar nascida em João Pessoa (PB).
+**ORLA** is an interactive front-end and WebGL engineering showcase for a conceptual zero-sugar Brazilian botanical sparkling beverage crafted in João Pessoa, Brazil.
 
-O objetivo do projeto é provar que uma experiência editorial **WebGL 3D de alto impacto visual** pode coexistir com:
+It demonstrates how a **high-impact real-time 3D web experience** can coexist with production web engineering standards:
 
-- **SEO e primeiro paint instantâneo** via SSR no **TanStack Start + Nitro**;
-- **Zero modelos `.glb` ou `.hdr` pesados** — toda a geometria da lata, iluminação de estúdio e rótulos PBR são sintetizados em tempo real;
-- **Arquitetura limpa e desacoplada** — o loop 3D/motion vive em módulos ES nativos fora da árvore de re-renderização do React;
-- **Acessibilidade de primeira classe** — navegação completa por teclado, foco confinado em diálogos WAI-ARIA, suporte a `prefers-reduced-motion` e fallback fotográfico automático quando WebGL não está disponível.
+- **Instant first paint & SEO** via Server-Side Rendering on **TanStack Start + Nitro** deployed on Vercel (`gru1`).
+- **Zero external `.glb` or `.hdr` downloads** — the entire 350 ml aluminum can mesh, studio lighting environment, and PBR labels are synthesized procedurally at runtime.
+- **Framework-independent 60 FPS motion loop** — Three.js and GSAP run inside isolated ES modules with deterministic teardown (`AbortController` + `.dispose()`), never triggering React re-renders.
+- **First-class accessibility & progressive fallback** — full keyboard navigation, WAI-ARIA modal focus traps, `prefers-reduced-motion` support, and automatic photographic fallback when WebGL is unavailable.
 
 ---
 
-## 🎨 Sabores & Sistema Cromático
+## Flavor System & Dynamic Palette
 
-Cada sabor transforma em sincronia o gradiente atmosférico radial, as luzes de recorte (rim lights) da lata 3D, a cor metálica do anel lacre, o rótulo PBR e o elenco de frutas e folhas em 3 planos de profundidade:
+Switching flavors synchronizes the radial atmospheric backdrop, 3D rim lights, metallic pull-tab tint, procedural PBR label, and three depth layers of floating botanicals:
 
 <table>
   <thead>
     <tr>
-      <th align="left">Sabor</th>
-      <th align="center">Atalho</th>
-      <th align="left">Atmosfera (Gradiente Radial)</th>
-      <th align="center">Contorno &amp; Anel 3D</th>
-      <th align="left">Assets Dedicados</th>
+      <th align="left">Flavor</th>
+      <th align="center">Shortcut</th>
+      <th align="left">Atmosphere (Radial Stops)</th>
+      <th align="center">Accent &amp; Rim</th>
+      <th align="left">Dedicated Assets</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td><strong>🟠 Maracujá</strong></td>
+      <td><strong>Maracujá (Passion Fruit)</strong></td>
       <td align="center"><kbd>1</kbd></td>
       <td><code>#b8620a</code> → <code>#4a2204</code> → <code>#120701</code></td>
-      <td align="center"><img alt="#ffb830" src="https://img.shields.io/badge/%20-%23ffb830-ffb830?style=flat-square" /></td>
-      <td>1 rótulo · 1 lata fallback · 6 frutas · 3 folhas</td>
+      <td align="center"><img src="docs/assets/swatch-maracuja.svg" alt="#ffb830" width="128" height="22" /></td>
+      <td>1 label · 1 fallback can · 6 fruits · 3 leaves</td>
     </tr>
     <tr>
-      <td><strong>🟢 Limão &amp; Hortelã</strong></td>
+      <td><strong>Limão &amp; Hortelã (Lime &amp; Mint)</strong></td>
       <td align="center"><kbd>2</kbd></td>
       <td><code>#168a52</code> → <code>#073d23</code> → <code>#021009</code></td>
-      <td align="center"><img alt="#a8f56e" src="https://img.shields.io/badge/%20-%23a8f56e-a8f56e?style=flat-square" /></td>
-      <td>1 rótulo · 1 lata fallback · 6 frutas · 3 folhas</td>
+      <td align="center"><img src="docs/assets/swatch-limao.svg" alt="#a8f56e" width="128" height="22" /></td>
+      <td>1 label · 1 fallback can · 6 fruits · 3 leaves</td>
     </tr>
     <tr>
-      <td><strong>🟣 Açaí</strong></td>
+      <td><strong>Açaí</strong></td>
       <td align="center"><kbd>3</kbd></td>
       <td><code>#6e2494</code> → <code>#2a0b3d</code> → <code>#09020f</code></td>
-      <td align="center"><img alt="#d49bff" src="https://img.shields.io/badge/%20-%23d49bff-d49bff?style=flat-square" /></td>
-      <td>1 rótulo · 1 lata fallback · 6 frutas · 3 folhas</td>
+      <td align="center"><img src="docs/assets/swatch-acai.svg" alt="#d49bff" width="128" height="22" /></td>
+      <td>1 label · 1 fallback can · 6 fruits · 3 leaves</td>
     </tr>
   </tbody>
 </table>
 
 ---
 
-## ⚙️ Engenharia Visual & Desafios Resolvidos
+## Visual Engineering
 
 <table>
   <thead>
     <tr>
-      <th align="left" width="28%">Desafio Técnico</th>
-      <th align="left">Como o ORLA resolve</th>
-      <th align="left" width="18%">Módulo</th>
+      <th align="left" width="28%">Engineering Challenge</th>
+      <th align="left">How ORLA solves it</th>
+      <th align="left" width="18%">Module</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td><strong>Malha 3D leve sem <code>.glb</code></strong></td>
-      <td>Sintetiza corpo cilíndrico (128 segmentos), tampa e base côncava via <code>LatheGeometry</code>, anel lacre chanfrado via <code>ExtrudeGeometry</code> e alumínio escovado procedural.</td>
+      <td><strong>Lightweight 3D mesh without <code>.glb</code></strong></td>
+      <td>Synthesizes the cylinder body (128 segments), lathed lid &amp; concave base (<code>LatheGeometry</code>), beveled pull-tab (<code>ExtrudeGeometry</code>), and brushed aluminum texture procedurally.</td>
       <td><a href="src/lata.js"><code>src/lata.js</code></a></td>
     </tr>
     <tr>
-      <td><strong>Iluminação PBR sem HDRI</strong></td>
-      <td>Monta uma cena de estúdio com domo gradiente, 4 softboxes verticais e luz zenital compilados com <code>PMREMGenerator</code> + tone mapping <code>ACESFilmic</code>.</td>
+      <td><strong>Studio PBR lighting without HDRI</strong></td>
+      <td>Builds a virtual photo studio (gradient dome + 4 vertical softboxes + overhead key) compiled via <code>PMREMGenerator</code> with <code>ACESFilmic</code> tone mapping.</td>
       <td><a href="src/lata.js"><code>src/lata.js</code></a></td>
     </tr>
     <tr>
-      <td><strong>Tipografia sem distorção em cilindro</strong></td>
-      <td>Compõe texturas <code>2048×1024</code> (<code>map</code> sRGB + <code>metalnessMap</code> fosco/acetinado) com compensação horizontal <code>SX ≈ 0.858</code> para proporção exata na curvatura UV.</td>
+      <td><strong>Distortion-free cylindrical type</strong></td>
+      <td>Composes <code>2048×1024</code> Canvas 2D textures (sRGB albedo + satin/matte <code>metalnessMap</code>) using horizontal UV aspect compensation <code>SX ≈ 0.858</code>.</td>
       <td><a href="src/rotulo.js"><code>src/rotulo.js</code></a></td>
     </tr>
     <tr>
-      <td><strong>3D nunca cobre textos da UI</strong></td>
-      <td>Lê caixas <code>[data-livre]</code> do DOM para centralizar a lata no vão livre e usa solver AABB iterativo + projeção 3D→2D (<code>Vector3.project</code>) para afastar frutas do texto e do rótulo.</td>
+      <td><strong>3D never overlaps UI typography</strong></td>
+      <td>Measures <code>[data-livre]</code> DOM rects to center the 3D can in the free corridor and runs a 4-iteration AABB collision solver with 3D→2D projection (<code>Vector3.project</code>) on floating fruits.</td>
       <td><a href="src/lata.js"><code>src/lata.js</code></a><br /><a href="src/frutas.js"><code>src/frutas.js</code></a></td>
     </tr>
     <tr>
-      <td><strong>Transição líquida fluida a 60 FPS</strong></td>
-      <td>Calcula 32 pontos senoidais por frame combinados em <code>clip-path: polygon(...)</code> e contorno SVG sincronizado, orquestrados em paralelo com o mergulho elástico da lata.</td>
+      <td><strong>Fluid 60 FPS liquid transition</strong></td>
+      <td>Evaluates 32 sinusoidal wave points per frame into a synced <code>clip-path: polygon(...)</code> mask and SVG crest stroke while the 3D can dives and returns with elastic squash-and-stretch.</td>
       <td><a href="src/main.js"><code>src/main.js</code></a></td>
     </tr>
     <tr>
-      <td><strong>Bolhas sem custo de CPU</strong></td>
-      <td>PRNG determinístico <strong>Mulberry32</strong> + distribuição pseudo-gaussiana gera 60 partículas uma única vez; toda a física ascendente roda em animações CSS compositor-only.</td>
+      <td><strong>Zero-CPU carbonation bubbles</strong></td>
+      <td>Deterministic <strong>Mulberry32</strong> PRNG with Irwin-Hall pseudo-Gaussian centering spawns 60 particles once; all upward motion runs on CSS compositor-only animations.</td>
       <td><a href="src/bolhas.js"><code>src/bolhas.js</code></a></td>
     </tr>
     <tr>
-      <td><strong>Performance &amp; bateria estáveis</strong></td>
-      <td>Downgrade adaptativo de <code>devicePixelRatio</code> se FPS &lt; 40, pausa automática via <code>IntersectionObserver</code> + <code>visibilitychange</code> e teardown completo via <code>AbortController</code> + <code>.dispose()</code>.</td>
+      <td><strong>Adaptive performance &amp; battery</strong></td>
+      <td>Monitors FPS over 2-second windows to step down <code>devicePixelRatio</code> if below 40 FPS, pauses WebGL via <code>IntersectionObserver</code> + <code>visibilitychange</code>, and disposes GPU resources cleanly.</td>
       <td><a href="src/lata.js"><code>src/lata.js</code></a><br /><a href="src/main.js"><code>src/main.js</code></a></td>
     </tr>
   </tbody>
@@ -148,34 +146,34 @@ Cada sabor transforma em sincronia o gradiente atmosférico radial, as luzes de 
 
 ---
 
-## 🧩 Arquitetura & Diagramas
+## Architecture & Diagrams
 
-### Arquitetura Híbrida (SSR + Módulos ES Independentes)
+### Hybrid SSR + Decoupled ES Motion Architecture
 
 ```mermaid
 flowchart TB
-    subgraph SSR["Servidor SSR · TanStack Start + Nitro"]
-        Server["src/server.ts\nWrapper SSR + Error Capture"]
-        Start["src/start.ts\nMiddleware de Erro + CSRF"]
-        Root["src/routes/__root.tsx\nShell HTML · Fontes · CSS"]
-        Page["src/routes/index.tsx\nMarcação Semântica · SEO · [data-livre]"]
+    subgraph SSR["SSR Layer · TanStack Start + Nitro"]
+        Server["src/server.ts\nSSR Entry + Error Normalization"]
+        Start["src/start.ts\nError + CSRF Middleware"]
+        Root["src/routes/__root.tsx\nHTML Shell · Self-hosted Fonts · CSS"]
+        Page["src/routes/index.tsx\nSemantic Markup · SEO · [data-livre]"]
         Server --> Start --> Root --> Page
     end
 
-    subgraph SSOT["Fonte Única de Verdade"]
-        Catalog["src/sabores.js\nEMPRESA · SABORES · TEXTOS · 33 WebPs"]
+    subgraph SSOT["Single Source of Truth"]
+        Catalog["src/sabores.js\nSABORES · TEXTOS · 33 Local WebPs"]
     end
 
-    subgraph Engine["Camada Client-Side · Dynamic Import"]
-        Main["src/main.js\nOrquestrador GSAP · Onda Líquida · A11y"]
+    subgraph Engine["Client-Side Engine · Dynamic Import"]
+        Main["src/main.js\nGSAP Orchestrator · Liquid Wave · A11y"]
         Label["src/rotulo.js\nCanvas 2D PBR + metalnessMap"]
-        Can["src/lata.js\nThree.js · PMREM · Projeção 3D→2D"]
-        Fruits["src/frutas.js\n3 Camadas Parallax · Repulsão · Solver AABB"]
-        Bubbles["src/bolhas.js\nPRNG Mulberry32 · 100% CSS"]
+        Can["src/lata.js\nThree.js · PMREM · 3D→2D Projection"]
+        Fruits["src/frutas.js\n3-Layer Parallax · Repulsion · AABB Solver"]
+        Bubbles["src/bolhas.js\nMulberry32 PRNG · 100% CSS"]
         Main --> Label --> Can
         Main --> Fruits
         Main --> Bubbles
-        Can -. "Bounding Box 2D" .-> Fruits
+        Can -. "2D Bounding Box" .-> Fruits
     end
 
     Page -->|"useEffect -> import('../main.js')"| Main
@@ -185,224 +183,158 @@ flowchart TB
     Catalog --> Fruits
 ```
 
-### Pipeline Procedural da Lata 3D
+### Procedural 3D Can Pipeline
 
 ```mermaid
 flowchart LR
-    Art["rotulo-*.webp"] --> Albedo["Canvas 2D Albedo\n2048×1024 + Vinheta + Tipografia"]
-    Art --> Metal["Canvas 2D Metalness\nAcetinado #5a5a5a · Texto Fosco #1c1c1c"]
-    Albedo --> CanMat["MeshStandardMaterial\nCorpo Cilíndrico"]
+    Art["rotulo-*.webp"] --> Albedo["Canvas 2D Albedo\n2048×1024 + Vignette + Typography"]
+    Art --> Metal["Canvas 2D Metalness\nSatin #5a5a5a · Matte Text #1c1c1c"]
+    Albedo --> CanMat["MeshStandardMaterial\nCylinder Body"]
     Metal --> CanMat
-    Studio["PMREMGenerator\n4 Softboxes + Luz Zenital"] --> Env["scene.environment"]
-    Alu["Alumínio Escovado\nCanvas 512×512"] --> CapMat["Tampa · Fundo · Rebite"]
-    Env --> WebGL["WebGLRenderer\nACESFilmic · DPR Adaptativo"]
+    Studio["PMREMGenerator\n4 Softboxes + Overhead Key"] --> Env["scene.environment"]
+    Alu["Brushed Aluminum\nCanvas 512×512"] --> CapMat["Lid · Base · Rivet"]
+    Env --> WebGL["WebGLRenderer\nACESFilmic · Adaptive DPR"]
     CanMat --> WebGL
     CapMat --> WebGL
 ```
 
-### Distribuição do Inventário Visual & Camadas da Cena
+### Active Scene Elements per Layer (Desktop)
 
 ```mermaid
 xychart-beta
-    title "Elementos Ativos na Cena por Camada (Desktop)"
-    x-axis ["Bolhas Tras", "Bolhas Frente", "Frutas Frente", "Frutas Fundo", "Folhas", "Malhas 3D", "Softboxes PMREM"]
-    y-axis "Quantidade de Elementos" 0 --> 50
+    title "Active Scene Elements by Layer (Desktop)"
+    x-axis ["Back Bubbles", "Front Bubbles", "Front Fruits", "Back Fruits", "Leaves", "3D Meshes", "PMREM Lights"]
+    y-axis "Count" 0 --> 50
     bar [46, 14, 6, 3, 4, 5, 5]
 ```
 
 <details>
-<summary><strong>📐 Aprofundamento matemático (Compensação UV, PRNG Mulberry32 e Solver AABB)</strong></summary>
+<summary><strong>Math notes (UV aspect compensation, Mulberry32 PRNG &amp; AABB collision solver)</strong></summary>
 
-1. **Compensação horizontal do rótulo cilíndrico (`src/rotulo.js`)**:
-   - Razão real do cilindro: $\frac{2\pi r}{h} = \frac{2\pi \cdot 0.33}{0.89} \approx 2.33$
-   - Razão da textura Canvas 2D: $\frac{W}{H} = \frac{2048}{1024} = 2.00$
-   - Fator de correção aplicado antes da tipografia: $S_X = \frac{h/H}{(2\pi r)/W} \approx 0.858$
+1. **Cylindrical UV horizontal compensation (`src/rotulo.js`)**:
+   - Cylinder unwrapped aspect ratio: $(2\pi r) / h = (2\pi \cdot 0.33) / 0.89 \approx 2.33$
+   - Canvas 2D texture aspect ratio: $W / H = 2048 / 1024 = 2.00$
+   - Scale factor applied before rasterizing typography: $S_X = \frac{h/H}{(2\pi r)/W} \approx 0.858$
 
-2. **Distribuição pseudo-gaussiana das bolhas (`src/bolhas.js`)**:
-   - Utiliza a soma normalizada de 3 amostras uniformes do PRNG **Mulberry32** (distribuição Irwin-Hall $n=3$): $x = \frac{u_1 + u_2 + u_3}{3}$, concentrando o fluxo ascendente em torno da lata sem bordas artificiais.
+2. **Pseudo-Gaussian bubble distribution (`src/bolhas.js`)**:
+   - Averages three uniform **Mulberry32** PRNG draws (Irwin-Hall $n=3$): $x = (u_1 + u_2 + u_3) / 3$, naturally clustering carbonation around the center can without sharp clipping edges.
 
-3. **Repulsão radial & solver AABB (`src/frutas.js`)**:
-   - Campo de repulsão do ponteiro nas frutas de primeiro plano para distância $d < 400\text{px}$:
-     $F = (1 - d/400) \cdot 80\text{px}$, amortecido por interpolação exponencial (`lerp = 0.1`) com torque proporcional ao deslocamento lateral.
-   - Resolução de colisão em até 4 iterações contra todos os `DOMRect` de `[data-livre]` mais a projeção 2D da caixa do rótulo da lata 3D.
+3. **Radial cursor repulsion & AABB solver (`src/frutas.js`)**:
+   - Foreground fruits within $d < 400\text{px}$ of the cursor receive radial repulsion $F = (1 - d/400) \cdot 80\text{px}$, smoothed via exponential interpolation (`lerp = 0.1`) with proportional rotation torque.
+   - Iterative separation (up to 4 passes) resolves overlaps against every `[data-livre]` rect plus the projected 2D bounding box of the 3D can label.
 
 </details>
 
 ---
 
-## 🛠️ Stack Tecnológica
+## Tech Stack
 
-| Camada                  | Tecnologias                                                        | Papel no projeto                                                                      |
-| :---------------------- | :----------------------------------------------------------------- | :------------------------------------------------------------------------------------ |
-| **Framework & SSR**     | React 19, TanStack Start, TanStack Router, TanStack Query          | Roteamento file-based, SSR streaming, SEO e isolamento de estado por requisição       |
-| **Motor 3D & Gráficos** | Three.js (WebGL2), Canvas 2D API, SVG dinâmico                     | Geometria procedural da lata, PBR `metalnessMap`, estúdio `PMREM` e onda líquida      |
-| **Animação & Física**   | GSAP 3, CSS Custom Properties, CSS `clip-path`                     | Coreografia de entrada, transição líquida, física elástica e bolhas compositor-only   |
-| **Estilo & Tipografia** | Tailwind CSS v4, CSS nativo, Fontsource (`Syne`, `Geist Variable`) | Tokens cromáticos dinâmicos, glassmorphism e fontes self-hosted com zero FOUT externo |
-| **Build & Hosting**     | Vite 8, Nitro v3, Bun, Vercel (`gru1`)                             | Bundle ultra-rápido, code-splitting client/server e edge caching imutável             |
-| **Qualidade & CI**      | TypeScript Strict, ESLint 9, Prettier 3, Vitest 4, GitHub Actions  | Verificação estática, padronização automática e testes unitários automatizados        |
-
----
-
-## ⌨️ Interações, Atalhos & Acessibilidade
-
-| Ação                     | Mouse / Toque                                      | Teclado                                                    | Acessibilidade                                             |
-| :----------------------- | :------------------------------------------------- | :--------------------------------------------------------- | :--------------------------------------------------------- |
-| **Girar lata 3D**        | Arrastar horizontalmente sobre a lata              | Focar `<canvas>` + <kbd>←</kbd> / <kbd>→</kbd>             | Retorno elástico suave + `aria-label` descritivo           |
-| **Trocar sabor**         | Clicar nas esferas de fruta                        | <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> ou setas no seletor | `role="radiogroup"` + anúncio via `aria-live="polite"`     |
-| **Painéis informativos** | Clicar em _Botânicos_, _Onde Encontrar_ ou _Sobre_ | <kbd>Tab</kbd> / <kbd>Shift+Tab</kbd> / <kbd>Esc</kbd>     | `role="dialog"`, `aria-modal="true"` e focus trap completo |
-| **Movimento reduzido**   | —                                                  | Preferência do sistema (`prefers-reduced-motion`)          | Substitui mergulhos/bolhas/parallax por crossfades sutis   |
-| **Sem WebGL**            | Automático                                         | Automático                                                 | Fallback transparente para fotografias `lata-*.webp`       |
+| Layer                | Technologies                                                       | Role                                                                 |
+| :------------------- | :----------------------------------------------------------------- | :------------------------------------------------------------------- |
+| **Framework & SSR**  | React 19, TanStack Start, TanStack Router, TanStack Query          | File-based routing, SSR streaming, SEO, per-request isolated state   |
+| **3D & Graphics**    | Three.js (WebGL2), Canvas 2D API, Dynamic SVG                      | Procedural 3D can, PBR `metalnessMap`, `PMREM` studio, liquid wave   |
+| **Motion & Physics** | GSAP 3, CSS Custom Properties, CSS `clip-path`                     | Choreography, elastic drag physics, compositor-only bubbles          |
+| **Styling & Fonts**  | Tailwind CSS v4, Native CSS, Fontsource (`Syne`, `Geist Variable`) | Dynamic theme tokens, glassmorphism, zero external font requests     |
+| **Build & Hosting**  | Vite 8, Nitro v3, Bun, Vercel (`gru1`)                             | Fast bundling, client/server code splitting, immutable asset caching |
+| **Quality & CI**     | TypeScript Strict, ESLint 9, Prettier 3, Vitest 4, GitHub Actions  | Type safety, automated formatting/linting, unit test suite           |
 
 ---
 
-## 📁 Estrutura do Repositório
+## Controls & Accessibility
+
+| Action             | Pointer / Touch                                 | Keyboard                                                     | Accessibility                                           |
+| :----------------- | :---------------------------------------------- | :----------------------------------------------------------- | :------------------------------------------------------ |
+| **Rotate 3D can**  | Drag horizontally across the can                | Focus `<canvas>` + <kbd>←</kbd> / <kbd>→</kbd>               | Elastic spring return + descriptive `aria-label`        |
+| **Switch flavor**  | Click flavor spheres                            | <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> or arrows on selector | `role="radiogroup"` + `aria-live="polite"` updates      |
+| **Info dialogs**   | Click _Botânicos_, _Onde Encontrar_, or _Sobre_ | <kbd>Tab</kbd> / <kbd>Shift+Tab</kbd> / <kbd>Esc</kbd>       | `role="dialog"`, `aria-modal="true"`, full focus trap   |
+| **Reduced motion** | —                                               | OS preference (`prefers-reduced-motion`)                     | Replaces 3D dives/bubbles/parallax with calm crossfades |
+| **No WebGL**       | Automatic                                       | Automatic                                                    | Transparent fallback to `lata-*.webp` studio renders    |
+
+---
+
+## Repository Layout
 
 ```text
 orla/
-├── .github/
-│   ├── workflows/ci.yml        # Pipeline CI: typecheck, lint, format, test e build
-│   └── PULL_REQUEST_TEMPLATE.md
+├── .github/workflows/ci.yml    # CI pipeline: typecheck, lint, format, test & build
 ├── docs/
-│   ├── assets/banner.png       # Arte editorial de capa do repositório
-│   ├── ARCHITECTURE.md         # Deep-dive arquitetural, fórmulas e diagramas
-│   ├── DECISIONS.md            # ADRs (Architecture Decision Records)
-│   └── DEPLOY.md               # Guia de produção e configuração Vercel
-├── public/
-│   ├── favicon.svg             # Símbolo vetorial da marca ORLA
-│   ├── og-cover.png            # Imagem Open Graph / Twitter Card
-│   └── robots.txt
+│   ├── assets/                 # Cover banner and flavor palette SVGs
+│   ├── ARCHITECTURE.md         # Architecture deep-dive, math & diagrams
+│   ├── DECISIONS.md            # Architecture Decision Records (ADRs)
+│   └── DEPLOY.md               # Production build & Vercel deployment guide
+├── public/                     # Favicon, Open Graph cover image & robots.txt
 ├── src/
-│   ├── assets/                 # 33 ativos WebP locais (rótulos, latas, frutas e folhas)
-│   ├── lib/
-│   │   ├── error-capture.ts    # Recuperação de pilha e cadeia de causas SSR
-│   │   └── error-page.ts       # Fallback HTML estilizado para erros 500
-│   ├── routes/
-│   │   ├── __root.tsx          # Shell HTML, fontes, SEO e telas 404/Erro
-│   │   └── index.tsx           # Landing page SSR + atributos [data-livre]
-│   ├── test/                   # Suíte unitária Vitest (rotas, catálogo, PRNG, SSR)
-│   ├── bolhas.js               # PRNG Mulberry32 + partículas 100% CSS
-│   ├── frutas.js               # Parallax em 3 planos, repulsão e solver AABB
-│   ├── lata.js                 # Motor 3D procedural Three.js + PMREM + DPR adaptativo
-│   ├── main.js                 # Orquestrador de animações, onda líquida e A11y
-│   ├── rotulo.js               # Gerador Canvas 2D PBR (albedo + metalnessMap)
-│   ├── sabores.js              # SSOT: dados Esdras Tech, sabores e glob de WebPs
-│   ├── router.tsx              # Factory isolada de Router + QueryClient por requisição
-│   ├── server.ts               # Entrypoint SSR com normalização de erros h3
-│   ├── start.ts                # Middlewares globais de erro e proteção CSRF
-│   ├── style.css               # Design visual completo, animações e responsividade
-│   └── styles.css              # Entrada Tailwind CSS v4
-├── vercel.json                 # Configuração Vercel (TanStack Start, gru1, headers)
+│   ├── assets/                 # 33 local WebP assets (labels, cans, fruits, leaves)
+│   ├── lib/                    # SSR error stack recovery & styled 500 fallback
+│   ├── routes/                 # TanStack Start root shell and landing page
+│   ├── test/                   # Vitest unit tests (routing, catalog, PRNG, SSR)
+│   ├── bolhas.js               # Mulberry32 PRNG + 100% CSS carbonation bubbles
+│   ├── frutas.js               # 3-layer parallax, radial repulsion & AABB solver
+│   ├── lata.js                 # Procedural Three.js can + PMREM + adaptive DPR
+│   ├── main.js                 # GSAP orchestrator, liquid wave & modal focus trap
+│   ├── rotulo.js               # Canvas 2D PBR label generator (albedo + metalness)
+│   ├── sabores.js              # SSOT: flavor catalog, links & WebP glob map
+│   ├── router.tsx              # Per-request Router + QueryClient factory
+│   ├── server.ts               # SSR server entry with h3 error normalization
+│   └── start.ts                # Global error and CSRF middlewares
+├── vercel.json                 # Vercel config (TanStack Start, gru1, headers)
 ├── vite.config.ts              # Vite 8 + TanStack Start + Nitro + React 19
-└── package.json                # Scripts canônicos e metadados Open Source
+└── package.json                # Canonical scripts & package metadata
 ```
 
 ---
 
-## 🚀 Executando Localmente
+## Running Locally
 
-Pré-requisitos: **[Bun](https://bun.sh) v1.2+** e **Node.js v22+**.
+Requirements: **[Bun](https://bun.sh) v1.2+** and **Node.js v22+**.
 
 ```bash
-# 1. Clone o repositório
 git clone https://github.com/GuilhermeEsdras/orla.git
 cd orla
-
-# 2. Instale as dependências com lockfile travado
 bun install --frozen-lockfile
-
-# 3. Inicie o servidor de desenvolvimento (http://localhost:3000)
 bun run dev
 ```
 
-### 🛡️ Scripts & Gates de Qualidade
+Open `http://localhost:3000`.
 
-| Comando                | Descrição                                                                                  |
-| :--------------------- | :----------------------------------------------------------------------------------------- |
-| `bun run dev`          | Sobe o servidor de desenvolvimento Vite + TanStack Start em `:3000`                        |
-| `bun run build`        | Gera build completo de produção (Client + SSR + Nitro) em `.output/`                       |
-| `bun run preview`      | Pré-visualiza localmente o build de produção                                               |
-| `bun run typecheck`    | Validação estrita de tipos com `tsc --noEmit`                                              |
-| `bun run lint`         | Análise estática ESLint 9 (TS/TSX/JS + React Hooks + Prettier)                             |
-| `bun run format:check` | Verifica padronização de formatação via Prettier                                           |
-| `bun run test`         | Executa a suíte unitária com Vitest + jsdom                                                |
-| `bun run check`        | Executa **todos os gates em sequência** (`typecheck → lint → format:check → test → build`) |
-| `bun run clean`        | Remove diretórios de build, cache e cobertura local                                        |
+### Quality Gates & Scripts
 
----
-
-## 📚 Documentação
-
-| Documento                                             | Conteúdo                                                                                 |
-| :---------------------------------------------------- | :--------------------------------------------------------------------------------------- |
-| [📐 Arquitetura Técnica](docs/ARCHITECTURE.md)        | Fronteira SSR/Client, pipeline PBR, compensação UV, solver AABB e sequência de transição |
-| [🧭 Decisões Arquiteturais (ADRs)](docs/DECISIONS.md) | Justificativas técnicas de 3D procedural, Canvas2D, Mulberry32 e independência de vendor |
-| [☁️ Guia de Deploy (Vercel)](docs/DEPLOY.md)          | Configuração `vercel.json`, região `gru1`, headers de segurança e checklist pós-deploy   |
-| [🤝 Guia de Contribuição](CONTRIBUTING.md)            | Fluxo de branches, Conventional Commits e validação obrigatória                          |
-| [🔐 Política de Segurança](SECURITY.md)               | Canal privado para divulgação responsável de vulnerabilidades                            |
-| [📜 Changelog](CHANGELOG.md)                          | Histórico de versões e entregas do projeto                                               |
+| Command                | Description                                                                  |
+| :--------------------- | :--------------------------------------------------------------------------- |
+| `bun run dev`          | Start Vite + TanStack Start dev server on `:3000`                            |
+| `bun run build`        | Build production client, SSR, and Nitro output into `.output/`               |
+| `bun run preview`      | Preview the production build locally                                         |
+| `bun run typecheck`    | Run strict TypeScript check (`tsc --noEmit`)                                 |
+| `bun run lint`         | Run ESLint 9 across TS/TSX/JS with React Hooks & Prettier                    |
+| `bun run format:check` | Verify formatting with Prettier                                              |
+| `bun run test`         | Execute Vitest unit test suite                                               |
+| `bun run check`        | Run all gates in sequence (`typecheck → lint → format:check → test → build`) |
+| `bun run clean`        | Clean local build, cache, and coverage artifacts                             |
 
 ---
 
-## 🏢 Esdras Tech Solutions
+## Documentation
 
-<div align="center">
-  <p>
-    <strong>Transformamos sua ideia em uma solução digital, sem complicação.</strong><br />
-    Engenharia de software, interfaces interativas e produtos digitais sob medida — de João Pessoa (PB) para todo o Brasil.
-  </p>
+| Document                              | Contents                                                                                 |
+| :------------------------------------ | :--------------------------------------------------------------------------------------- |
+| [Architecture](docs/ARCHITECTURE.md)  | SSR/client boundary, PBR pipeline, UV compensation, AABB collision solver                |
+| [Decisions (ADRs)](docs/DECISIONS.md) | Why procedural 3D, Canvas 2D PBR labels, Mulberry32 CSS bubbles, and zero vendor lock-in |
+| [Deployment Guide](docs/DEPLOY.md)    | Vercel configuration, `gru1` region, security headers, and post-deploy checklist         |
+| [Contributing](CONTRIBUTING.md)       | Branch conventions, Conventional Commits, and PR validation                              |
+| [Security](SECURITY.md)               | Private vulnerability reporting policy                                                   |
+| [Changelog](CHANGELOG.md)             | Version history and release notes                                                        |
 
-  <table>
-    <thead>
-      <tr>
-        <th align="center">Canal</th>
-        <th align="left">Endereço Oficial</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td align="center">🌐 <strong>Site Oficial</strong></td>
-        <td><a href="https://esdras.tech">esdras.tech</a></td>
-      </tr>
-      <tr>
-        <td align="center">🧪 <strong>Vitrine &amp; Demos (Lab)</strong></td>
-        <td><a href="https://lab.esdras.tech">lab.esdras.tech</a></td>
-      </tr>
-      <tr>
-        <td align="center">👨‍💻 <strong>Portfólio de Engenharia</strong></td>
-        <td><a href="https://developer.esdras.tech">developer.esdras.tech</a></td>
-      </tr>
-      <tr>
-        <td align="center">🔗 <strong>Links &amp; Bio</strong></td>
-        <td><a href="https://bio.esdras.tech">bio.esdras.tech</a></td>
-      </tr>
-      <tr>
-        <td align="center">💬 <strong>WhatsApp Comercial</strong></td>
-        <td><a href="https://wa.me/5583991553939">(83) 9 9155-3939</a></td>
-      </tr>
-      <tr>
-        <td align="center">✉️ <strong>E-mail</strong></td>
-        <td><a href="mailto:contato@esdras.tech">contato@esdras.tech</a></td>
-      </tr>
-      <tr>
-        <td align="center">📸 <strong>Instagram</strong></td>
-        <td><a href="https://instagram.com/esdras.tech">@esdras.tech</a></td>
-      </tr>
-      <tr>
-        <td align="center">💼 <strong>LinkedIn</strong></td>
-        <td><a href="https://www.linkedin.com/company/esdras-tech">linkedin.com/company/esdras-tech</a></td>
-      </tr>
-      <tr>
-        <td align="center">🐙 <strong>GitHub</strong></td>
-        <td><a href="https://github.com/GuilhermeEsdras">github.com/GuilhermeEsdras</a></td>
-      </tr>
-    </tbody>
-  </table>
+---
 
-  <br />
+## License & Author
 
-  <p>
-    Distribuído sob a licença <a href="LICENSE"><strong>MIT</strong></a> ·
-    Desenvolvido por <a href="https://developer.esdras.tech"><strong>Guilherme Esdras</strong></a> ·
-    <strong>© 2026 Esdras Tech Solutions</strong>
-  </p>
-</div>
+[MIT](LICENSE) · Built by **[Guilherme Esdras](https://developer.esdras.tech)** at **[Esdras Tech Solutions](https://esdras.tech)**.
+
+<p align="center">
+  <a href="https://orla-nu-coral.vercel.app">Live Demo</a> ·
+  <a href="https://esdras.tech">esdras.tech</a> ·
+  <a href="https://lab.esdras.tech">lab.esdras.tech</a> ·
+  <a href="https://developer.esdras.tech">developer.esdras.tech</a> ·
+  <a href="https://www.linkedin.com/company/esdras-tech">LinkedIn</a> ·
+  <a href="mailto:contato@esdras.tech">contato@esdras.tech</a>
+</p>

@@ -21,7 +21,7 @@ describe("Captura e página de fallback SSR", () => {
   it("renderiza página HTML de erro em português com marca da ORLA", () => {
     const html = renderErrorPage();
     expect(html).toContain('lang="pt-BR"');
-    expect(html).toContain("ORLA · Esdras Tech Solutions");
+    expect(html).toContain("ORLA");
     expect(html).toContain("Tentar novamente");
   });
 });

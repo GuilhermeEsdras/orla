@@ -4,7 +4,7 @@ import { EMPRESA, IMG, MSG_REVENDA, SABORES, linkWhats, msgPedido } from "../sab
 
 const TITULO = "ORLA · Refrigerante botânico zero açúcar";
 const DESC =
-  "ORLA é o refrigerante botânico zero açúcar feito com extrato natural de frutas brasileiras: Maracujá, Limão & Hortelã e Açaí. Experiência interativa 3D por Esdras Tech Solutions.";
+  "ORLA é o refrigerante botânico zero açúcar feito com extrato natural de frutas brasileiras: Maracujá, Limão & Hortelã e Açaí. Lata de 350 ml, gaseificação fina.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -15,7 +15,7 @@ export const Route = createFileRoute("/")({
       { property: "og:description", content: DESC },
       { property: "og:type", content: "website" },
       { property: "og:locale", content: "pt_BR" },
-      { property: "og:site_name", content: "ORLA · Esdras Tech Solutions" },
+      { property: "og:site_name", content: "ORLA" },
       { property: "og:image", content: "/og-cover.png" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: TITULO },
@@ -377,22 +377,15 @@ function Index() {
         <p className="painel-sub painel-anima">
           Fundada em João Pessoa (PB), a <strong>Orla Bebidas Botânicas</strong> nasceu da vontade
           de criar um refrigerante que respeitasse o paladar brasileiro sem recorrer ao excesso de
-          açúcar ou aromatizantes sintéticos. Esta experiência interativa em WebGL e motion design
-          faz parte da vitrine técnica da{" "}
-          <a href={EMPRESA.site} target="_blank" rel="noopener noreferrer">
-            <strong>{EMPRESA.nome}</strong>
-          </a>
-          .
+          açúcar ou aromatizantes sintéticos. Trabalhamos em pequenos lotes com fornecedores
+          regionais de frutas, unindo técnica de bebida artesanal com praticidade de lata.
         </p>
         <div className="painel-inst painel-anima">
-          <span>{EMPRESA.nome}</span>
+          <span>Orla Bebidas Botânicas</span>
           <span>{EMPRESA.cidade}</span>
           <a href={`mailto:${EMPRESA.email}`}>{EMPRESA.email}</a>
           <a href={EMPRESA.lab} target="_blank" rel="noopener noreferrer">
             lab.esdras.tech ↗
-          </a>
-          <a href={EMPRESA.instagram} target="_blank" rel="noopener noreferrer">
-            {EMPRESA.instagramHandle}
           </a>
           <a href={EMPRESA.github} target="_blank" rel="noopener noreferrer">
             GitHub ↗

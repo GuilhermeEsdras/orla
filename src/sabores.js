@@ -1,11 +1,11 @@
 /**
- * @file Catálogo central de sabores, identidade institucional e mapa de assets da ORLA.
+ * @file Catálogo central de sabores, links de contato e mapa de assets da ORLA.
  *
  * Fonte única de verdade (SSOT) consumida tanto pela renderização SSR (`src/routes/index.tsx`)
  * quanto pelos módulos client-side de 3D e animação (`main.js`, `rotulo.js`, `frutas.js`).
  */
 
-/** Dados institucionais oficiais da Esdras Tech Solutions. */
+/** Dados de contato e créditos oficiais. */
 export const EMPRESA = Object.freeze({
   nome: "Esdras Tech Solutions",
   nomeCurto: "Esdras Tech",
@@ -16,8 +16,6 @@ export const EMPRESA = Object.freeze({
   lab: "https://lab.esdras.tech",
   bio: "https://bio.esdras.tech",
   email: "contato@esdras.tech",
-  instagram: "https://instagram.com/esdras.tech",
-  instagramHandle: "@esdras.tech",
   linkedin: "https://www.linkedin.com/company/esdras-tech",
   github: "https://github.com/GuilhermeEsdras/orla",
   whatsapp: "5583991553939",
@@ -34,20 +32,15 @@ export const TEXTOS = Object.freeze({
 });
 
 /**
- * Catálogo completo de sabores disponíveis.
- *
- * Cada sabor define:
- * - `fundo`: gradiente radial de 3 paradas `[centro, médio, borda]`
- * - `contorno`: cor de destaque das rim lights 3D, do lacre metálico e das partículas
- * - `rotulo` / `lata` / `bolha`: chaves no mapa `IMG`
- * - `frutas` / `folhas`: sequência ordenada de sprites usados nas camadas de profundidade
- * - `realce`: filtro CSS opcional para aumentar contraste em sabores de tonalidade escura
+ * Catálogo imutável de sabores disponíveis.
+ * Cada item define paleta atmosférica (gradiente radial de 3 paradas),
+ * cor de recorte/anel 3D (`contorno`), mapeamento de assets e realce óptico.
  */
 export const SABORES = Object.freeze([
   Object.freeze({
     id: "maracuja",
     nome: "Maracujá",
-    subtitulo: "Azedo brasileiro · notas cítricas tropicais",
+    subtitulo: "Maracujá-azedo com gaseificação fina",
     preco: "R$ 7,90",
     fundo: Object.freeze(["#b8620a", "#4a2204", "#120701"]),
     contorno: "#ffb830",
@@ -61,7 +54,7 @@ export const SABORES = Object.freeze([
   Object.freeze({
     id: "limao",
     nome: "Limão & Hortelã",
-    subtitulo: "Limão-taiti fresco · infusão de folhas de hortelã",
+    subtitulo: "Limão-taiti com folhas frescas de hortelã",
     preco: "R$ 7,90",
     fundo: Object.freeze(["#168a52", "#073d23", "#021009"]),
     contorno: "#a8f56e",
@@ -75,7 +68,7 @@ export const SABORES = Object.freeze([
   Object.freeze({
     id: "acai",
     nome: "Açaí",
-    subtitulo: "Extrato amazônico · perlage seca e aveludada",
+    subtitulo: "Extrato amazônico intenso de açaí",
     preco: "R$ 7,90",
     fundo: Object.freeze(["#6e2494", "#2a0b3d", "#09020f"]),
     contorno: "#d49bff",
@@ -88,55 +81,58 @@ export const SABORES = Object.freeze([
   }),
 ]);
 
-/** Mensagem padrão para contato comercial de revendedores ou interesse no projeto. */
+/** Mensagem padrão para contatos comerciais e revendedores. */
 export const MSG_REVENDA =
-  "Olá! Vi a experiência interativa ORLA no portfólio da Esdras Tech Solutions e gostaria de conversar sobre um projeto digital.";
+  "Olá! Tenho interesse em revender ORLA ou conversar sobre um projeto digital.";
 
 /**
- * Monta um link `wa.me` com a mensagem codificada em UTF-8.
- * @param {string} msg Mensagem pré-preenchida no WhatsApp.
+ * Monta um link oficial `wa.me` com mensagem previamente codificada em URI.
+ *
+ * @param {string} msg - Mensagem pré-preenchida para o atendimento.
  * @returns {string} URL completa para abertura no WhatsApp Web ou App.
  */
-export const linkWhats = (msg) =>
-  `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(String(msg ?? "").trim())}`;
+export const linkWhats = (msg) => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`;
 
 /**
- * Gera a mensagem personalizada de pedido/demonstração para o sabor selecionado.
- * @param {{ nome: string }} sabor Sabor ativo no seletor.
+ * Gera a mensagem contextualizada de pedido para o sabor atualmente selecionado.
+ *
+ * @param {{ nome: string }} sabor - Registro de sabor do catálogo.
  * @returns {string} Texto pronto para envio via WhatsApp.
  */
-export const msgPedido = (sabor) =>
-  `Olá! Quero pedir ORLA Zero sabor ${sabor.nome} (demo interativa Esdras Tech Solutions).`;
+export const msgPedido = (sabor) => `Olá! Quero pedir ORLA Zero sabor ${sabor.nome}.`;
 
 /**
- * Busca um sabor pelo seu identificador (`maracuja`, `limao`, `acai`).
- * @param {string} id Identificador único do sabor.
- * @returns {typeof SABORES[number] | undefined}
+ * Localiza um sabor no catálogo pelo seu identificador (`id`).
+ *
+ * @param {string} id
  */
 export const buscarSabor = (id) => SABORES.find((sabor) => sabor.id === id);
 
 /**
- * Mapa de imagens otimizadas em WebP: chave (nome sem extensão) -> URL com hash do Vite.
- * Resolvido em tempo de build via `import.meta.glob`, garantindo cache imutável em produção.
+ * Mapa de imagens locais otimizadas pelo Vite: chave (nome sem extensão) -> URL com hash.
+ * Carregado de forma síncrona (`eager: true`) para suportar SSR sem divergência de hidratação.
+ *
+ * @type {Record<string, string>}
  */
-const modulosWebp = import.meta.glob("./assets/*.webp", { eager: true, import: "default" });
+const modulosAssets = import.meta.glob("./assets/*.webp", {
+  eager: true,
+  import: "default",
+});
 
 /** @type {Record<string, string>} */
 export const IMG = Object.freeze(
   Object.fromEntries(
-    Object.entries(modulosWebp).map(([caminho, url]) => {
-      const nome = caminho
-        .split("/")
-        .pop()
-        .replace(/\.webp$/i, "");
-      return [nome, /** @type {string} */ (url)];
+    Object.entries(modulosAssets).map(([caminho, url]) => {
+      const nome = (caminho.split("/").pop() ?? "").replace(/\.webp$/i, "");
+      return [nome, String(url)];
     }),
   ),
 );
 
 /**
- * Resolve com segurança a URL de um asset registrado em `IMG`.
- * @param {string} nome Nome lógico do arquivo sem extensão.
- * @returns {string} URL resolvida ou string vazia se não existir.
+ * Resolve de forma segura a URL de um asset registrado em {@link IMG}.
+ *
+ * @param {string} nome - Nome lógico do arquivo sem extensão (ex.: `"lata-maracuja"`).
+ * @returns {string} URL pública do asset ou string vazia caso não exista.
  */
 export const obterImagem = (nome) => IMG[nome] ?? "";

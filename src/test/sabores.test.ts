@@ -54,6 +54,6 @@ describe("Catálogo de sabores e identidade Esdras Tech", () => {
     expect(decodeURIComponent(link)).toContain("Maracujá");
 
     const revenda = linkWhats(MSG_REVENDA);
-    expect(decodeURIComponent(revenda)).toContain("Esdras Tech Solutions");
+    expect(decodeURIComponent(revenda)).toContain("ORLA");
   });
 });
